@@ -1,0 +1,46 @@
+/* inset-corner - base class */
+.inset-corner {
+  --r: 24px; /* radius of the cut */
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+/* inset-tl - top-left */
+.inset-tl {
+  -webkit-mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at top left, #000 99%, #0000 100%);
+  -webkit-mask-composite: destination-out;
+  mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at top left, #000 99%, transparent 100%);
+  mask-composite: exclude;
+}
+
+/* inset-tr - top-right */
+.inset-tr {
+  -webkit-mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at top right, #000 99%, #0000 100%);
+  -webkit-mask-composite: destination-out;
+  mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at top right, #000 99%, transparent 100%);
+  mask-composite: exclude;
+}
+
+/* inset-bl - bottom-left */
+.inset-bl {
+  -webkit-mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at bottom left, #000 99%, #0000 100%);
+  -webkit-mask-composite: destination-out;
+  mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at bottom left, #000 99%, transparent 100%);
+  mask-composite: exclude;
+}
+
+/* inset-br - bottom-right */
+.inset-br {
+  -webkit-mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at bottom right, #000 99%, #0000 100%);
+  -webkit-mask-composite: destination-out;
+  mask: linear-gradient(#000 0 0),
+    radial-gradient(circle var(--r) at bottom right, #000 99%, transparent 100%);
+  mask-composite: exclude;
+}

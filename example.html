@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inner Corners CSS - Examples</title>
+    <link rel="stylesheet" href="inner-corners.css" />
+    <link rel="stylesheet" href="example.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Inner Corners CSS</h1>
+      <p class="subtitle">Fill concave corners between adjacent blocks</p>
+
+      <!-- Example 1: L-shape -->
+      <section>
+        <h2>L-shape</h2>
+        <div class="l-shape">
+          <!-- Top block -->
+          <div
+            style="
+              position: relative;
+              background: #c8ff00;
+              width: 160px;
+              height: 160px;
+              border-radius: 24px 24px 0 0;
+            "
+          >
+            <!-- right: -X, bottom: 0 → rotate: 90deg -->
+            <div
+              class="inset-corner inset-tl"
+              style="
+                position: absolute;
+                bottom: 0;
+                right: -24px;
+                width: 24px;
+                height: 24px;
+                background: #c8ff00;
+                rotate: 90deg;
+              "
+            ></div>
+          </div>
+          <!-- Bottom block -->
+          <div
+            style="
+              background: #c8ff00;
+              width: 280px;
+              height: 80px;
+              border-radius: 0 24px 24px 24px;
+            "
+          ></div>
+        </div>
+      </section>
+
+      <!-- Example 2: Steps -->
+      <section>
+        <h2>Steps</h2>
+        <div class="steps">
+          <!-- Step 1 -->
+          <div
+            style="
+              position: relative;
+              background: #4ecdc4;
+              width: 100px;
+              height: 60px;
+              border-radius: 16px 16px 0 0;
+            "
+          >
+            <div
+              class="inset-corner inset-tl"
+              style="
+                --r: 16px;
+                position: absolute;
+                bottom: 0;
+                right: -16px;
+                width: 16px;
+                height: 16px;
+                background: #4ecdc4;
+                rotate: 90deg;
+              "
+            ></div>
+          </div>
+          <!-- Step 2 -->
+          <div
+            style="
+              position: relative;
+              background: #4ecdc4;
+              width: 180px;
+              height: 60px;
+              border-radius: 0 16px 0 0;
+            "
+          >
+            <div
+              class="inset-corner inset-tl"
+              style="
+                --r: 16px;
+                position: absolute;
+                bottom: 0;
+                right: -16px;
+                width: 16px;
+                height: 16px;
+                background: #4ecdc4;
+                rotate: 90deg;
+              "
+            ></div>
+          </div>
+          <!-- Step 3 -->
+          <div
+            style="
+              background: #4ecdc4;
+              width: 260px;
+              height: 60px;
+              border-radius: 0 16px 16px 16px;
+            "
+          ></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
